@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book Your Sanctuary | Riverside Nails &amp; Spa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#574500",
+                    "surface-tint": "#4d6453",
+                    "on-surface-variant": "#434843",
+                    "surface-container-highest": "#e2e2e2",
+                    "primary": "#061b0e",
+                    "on-error-container": "#93000a",
+                    "surface": "#f9f9f9",
+                    "outline": "#737973",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#605e56",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "inverse-primary": "#b4cdb8",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#1c1c15",
+                    "on-primary-container": "#819986",
+                    "inverse-surface": "#303030",
+                    "secondary-fixed-dim": "#cac6bc",
+                    "tertiary-container": "#cba72f",
+                    "on-primary-fixed-variant": "#364c3c",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#64635a",
+                    "surface-dim": "#dadada",
+                    "on-secondary-fixed-variant": "#48473f",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary-container": "#e3dfd5",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1b1b1b",
+                    "on-tertiary-container": "#4e3d00",
+                    "tertiary": "#735c00",
+                    "surface-variant": "#e2e2e2",
+                    "on-background": "#1b1b1b",
+                    "on-primary-fixed": "#0b2013",
+                    "on-error": "#ffffff",
+                    "background": "#f9f9f9",
+                    "on-tertiary-fixed": "#241a00",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed": "#e6e2d8",
+                    "outline-variant": "#c3c8c1",
+                    "primary-fixed-dim": "#b4cdb8",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#d0e9d4",
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary-container": "#1b3022",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-container-high": "#e8e8e8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "section-gap": "120px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "label-md": ["Manrope"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-bg {
+            background: rgba(249, 249, 249, 0.9);
+            backdrop-filter: blur(12px);
+        }
+        .luxury-shadow {
+            box-shadow: 0 10px 40px -10px rgba(6, 27, 14, 0.08);
+        }
+        .ghost-border {
+            border-color: rgba(115, 92, 0, 0.15);
+        }
+        input:focus {
+            outline: none;
+            border-bottom-color: #735c00 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-primary/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">Riverside Nails &amp; Spa</span>
+<div class="hidden md:flex gap-12">
+<a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors" href="#">Home</a>
+<a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors" href="#">Services</a>
+<a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors" href="#">Gallery</a>
+<a class="font-body-md text-label-md uppercase tracking-widest text-tertiary border-b border-tertiary pb-1" href="#">Booking</a>
+<a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant dark:text-surface-variant hover:text-tertiary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-none font-label-md text-label-md uppercase tracking-widest hover:bg-opacity-90 transition-all">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop relative">
+<!-- Background Imagery -->
+<div class="fixed inset-0 -z-10 opacity-10">
+<img class="w-full h-full object-cover grayscale" data-alt="A high-end, minimalist spa interior featuring clean white marble surfaces, soft ambient lighting, and elegant botanical accents. The scene captures a tranquil atmosphere with deep organic shadows and a sense of quiet luxury, perfectly aligning with the restorative elegance of the brand. The lighting is ethereal and soft, emphasizing a high-fashion editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdZ2NGPhGYj7KfbyeHffriCGycgSGXT7vGPX7N7JmqPl3YjHv40Tdv9Tydw1bBSNtbD3310JKS5fpQl03-PugPeHTWtFTHWP42DoUXy6wa97NVNP8bjPE2t7zpXoHxIWJ4c7nmgUGmaGRDz4mDN9gtlTn3c1rJm9Zf4wxSf53E9xF3riq4nqrxqGJO3oCMVyJ6Wo1i-yufeap4sZTx3EltFDNf4Li95RwEtFrGf50iRN_jhBF6VAC5HV0Fai756_0JxdQAohVamz_3"/>
+</div>
+<div class="max-w-4xl mx-auto">
+<!-- Header Section -->
+<header class="text-center mb-16">
+<h1 class="font-display-lg text-display-lg text-primary mb-4 italic">Reserve Your Experience</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Step into a sanctuary of restorative elegance. Every detail is curated to provide a frictionless transition from the outside world to total tranquility.
+                </p>
+</header>
+<!-- Booking Stepper -->
+<div class="flex justify-between items-center mb-12 max-w-lg mx-auto">
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-md">1</div>
+<span class="font-label-md text-primary">Service</span>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant mx-4 mt-[-20px]"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border border-outline flex items-center justify-center text-outline font-label-md">2</div>
+<span class="font-label-md text-on-surface-variant">Specialist</span>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant mx-4 mt-[-20px]"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full border border-outline flex items-center justify-center text-outline font-label-md">3</div>
+<span class="font-label-md text-on-surface-variant">Schedule</span>
+</div>
+</div>
+<!-- Booking Card -->
+<div class="bg-secondary-container/30 luxury-shadow p-8 md:p-16 border border-white/50 relative overflow-hidden">
+<!-- Champagne Accent -->
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Service Selection Column -->
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary flex items-center gap-4">
+                            Select Your Journey
+                            <span class="material-symbols-outlined text-tertiary">spa</span>
+</h2>
+<div class="space-y-4">
+<label class="block group cursor-pointer">
+<div class="flex items-center justify-between p-6 bg-white border border-transparent group-hover:border-tertiary transition-all">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant">front_hand</span>
+<div>
+<p class="font-label-md text-primary">Riverside Signature Manicure</p>
+<p class="font-body-md text-on-surface-variant text-sm">60 Minutes of restorative care</p>
+</div>
+</div>
+<span class="font-label-md text-tertiary">$40</span>
+</div>
+</label>
+<label class="block group cursor-pointer">
+<div class="flex items-center justify-between p-6 bg-white border border-transparent group-hover:border-tertiary transition-all">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant">footprint</span>
+<div>
+<p class="font-label-md text-primary">Luxury Candle Pedicure</p>
+<p class="font-body-md text-on-surface-variant text-sm">70 Minutes with CBD infusion</p>
+</div>
+</div>
+<span class="font-label-md text-tertiary">$95</span>
+</div>
+</label>
+<label class="block group cursor-pointer">
+<div class="flex items-center justify-between p-6 bg-white border border-transparent group-hover:border-tertiary transition-all">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant">brush</span>
+<div>
+<p class="font-label-md text-primary">Gel Powder Full Set</p>
+<p class="font-body-md text-on-surface-variant text-sm">Premium long-lasting artificial</p>
+</div>
+</div>
+<span class="font-label-md text-tertiary">$40+</span>
+</div>
+</label>
+<label class="block group cursor-pointer">
+<div class="flex items-center justify-between p-6 bg-white border border-transparent group-hover:border-tertiary transition-all">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant">visibility</span>
+<div>
+<p class="font-label-md text-primary">Eyelash Extensions - Cluster</p>
+<p class="font-body-md text-on-surface-variant text-sm">Elegant lash enhancement</p>
+</div>
+</div>
+<span class="font-label-md text-tertiary">$45+</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Details & Action Column -->
+<div class="bg-surface-container-low p-8 border-l border-outline-variant/30 flex flex-col justify-between">
+<div>
+<img class="w-full h-48 object-cover mb-8 grayscale hover:grayscale-0 transition-all duration-700" data-alt="A close-up, high-fashion shot of manicured hands resting on soft, champagne-colored silk fabric. The nails feature delicate gold leaf accents over a milky white base, reflecting a sophisticated and artistic aesthetic. The lighting is warm and directional, creating soft shadows that emphasize the texture of the silk and the precision of the nail artistry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZOCPpK7an1spbx5SoZpJH8MBk1bx-LyDOwhZcS9nP6_Gt23MwEP2cvznWnr-IMO7cY7jywqdUJsgqOZpquUouyn6IA8ZSWwUsVuYbKe0zgBeX1KVjOrhsj_o6QrKWR3VDWGxEqbzGOU6h1sBAjHAsfcAZPCPffoohezwDBRar01g3Qgj_S-spvjPIYhqGTuicb3Yxpo8X9QU9wQNvahdgwYGpjjyasRTyv9R3f5tBRJBFLE4nc9s3S1SnU_3d56bwjYf0F8A4OzM2"/>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 italic">Experience Details</h3>
+<p class="font-body-md text-on-surface-variant mb-6 italic">"A sanctuary for the soul, crafted through the precision of the hand."</p>
+<ul class="space-y-4 font-body-md text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                                    Premium Organic Oils
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                                    Complimentary Tea Service
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                                    Sanitized, Single-Use Tools
+                                </li>
+</ul>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/30">
+<div class="flex justify-between items-center mb-8">
+<span class="font-label-md text-on-surface-variant uppercase tracking-widest">Est. Total</span>
+<span class="font-headline-md text-primary">$0.00</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 font-label-md text-label-md uppercase tracking-[0.2em] hover:bg-opacity-95 active:scale-95 transition-all shadow-lg">
+                                Continue to Specialist
+                            </button>
+<p class="text-center mt-4 text-xs font-body-md text-outline uppercase tracking-widest">Safe &amp; Secure Booking</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 opacity-40 grayscale">
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary scale-125">workspace_premium</span>
+<span class="font-label-md text-[10px] uppercase tracking-widest">Premium Care</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary scale-125">sanitizer</span>
+<span class="font-label-md text-[10px] uppercase tracking-widest">Pure Hygiene</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary scale-125">event_available</span>
+<span class="font-label-md text-[10px] uppercase tracking-widest">Instant Confirmation</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary scale-125">eco</span>
+<span class="font-label-md text-[10px] uppercase tracking-widest">Organic Options</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-section-gap pb-8 bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container font-body-md text-body-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline-lg text-headline-lg text-tertiary-fixed block mb-6">Riverside</span>
+<p class="text-on-primary/70 mb-6">1620 Margaret St, Ste 103,<br/>Jacksonville, FL 32204</p>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-6 uppercase tracking-widest">Services</h4>
+<ul class="space-y-3">
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Manicures</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Spa Pedicures</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Artificial Nails</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Waxing</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-6 uppercase tracking-widest">Experience</h4>
+<ul class="space-y-3">
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">About Us</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Eyelash Extensions</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Kids Services</a></li>
+<li><a class="text-on-primary/80 hover:text-tertiary-fixed hover:translate-x-1 transition-transform inline-block" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-tertiary-fixed mb-6 uppercase tracking-widest">Contact</h4>
+<p class="mb-4">904-388-5851</p>
+<div class="flex justify-center md:justify-start gap-4 mt-6">
+<a class="w-10 h-10 border border-on-primary/20 flex items-center justify-center rounded-full hover:border-tertiary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 border border-on-primary/20 flex items-center justify-center rounded-full hover:border-tertiary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-on-primary/10 max-w-container-max mx-auto px-margin-desktop text-center">
+<p class="text-on-primary/40 text-sm">© 2024 Riverside Nails &amp; Spa. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>

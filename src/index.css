@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #f9f9f9;
+    color: #1b1b1b;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    background: rgba(249, 249, 249, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .luxury-shadow {
+    box-shadow: 0 10px 40px -10px rgba(6, 27, 14, 0.08);
+  }
+
+  .luxury-shadow-sm {
+    box-shadow: 0 4px 20px -4px rgba(27, 48, 34, 0.05);
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white font-manrope text-xs font-semibold uppercase tracking-[0.15em] px-8 py-3 rounded transition-all duration-200 hover:bg-primary-container;
+  }
+
+  .btn-ghost {
+    @apply border border-tertiary text-tertiary font-manrope text-xs font-semibold uppercase tracking-[0.15em] px-8 py-3 rounded bg-transparent transition-all duration-200 hover:bg-tertiary hover:text-white;
+  }
+
+  .nav-link {
+    @apply font-manrope text-xs font-semibold uppercase tracking-[0.12em] text-on-surface-variant transition-colors duration-200 hover:text-tertiary;
+  }
+
+  .nav-link-active {
+    @apply text-tertiary border-b border-tertiary pb-0.5;
+  }
+
+  .section-container {
+    @apply max-w-container mx-auto px-5 md:px-16;
+  }
+
+  .placeholder-img {
+    @apply bg-champagne flex items-center justify-center;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Testimonial fade */
+.testimonial-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.testimonial-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+.testimonial-exit {
+  opacity: 1;
+}
+.testimonial-exit-active {
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Gold divider */
+.gold-divider {
+  border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* Input bottom border style */
+.input-luxury {
+  @apply bg-transparent border-0 border-b border-outline-variant font-manrope font-light text-on-surface placeholder:text-on-surface-variant/50 placeholder:font-light py-3 px-0 w-full focus:outline-none focus:border-tertiary transition-colors duration-200;
+}
+
+/* Service card hover */
+.service-card:hover .service-card-img {
+  transform: scale(1.05);
+}
+
+/* Page entrance animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-reveal {
+  animation: heroReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
